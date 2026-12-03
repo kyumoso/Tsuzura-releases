@@ -1,0 +1,5 @@
+Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.
+https://creativecommons.org/licenses/by/3.0/
+https://git-scm.com/community/logos
+
+Tsuzura uses an icon redrawn from the Git logo by Material Icon Theme (mit_git.svg).
