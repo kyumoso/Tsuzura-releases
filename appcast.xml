@@ -3,18 +3,19 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.0.3</title>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>1.0.4</title>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 04 Dec 2026 06:54:52 +0000</pubDate>
-      <description><![CDATA[<h3>1.0.3</h3>
+      <pubDate>Fri, 04 Dec 2026 09:43:40 +0000</pubDate>
+      <description><![CDATA[<h3>1.0.4</h3>
 <ul>
-<li>ブランチとタグの画面から、ブランチを切り替えられるようになりました（リモートのブランチも。ボタン・ダブルクリック・右クリック）</li>
-<li>ブランチとタグの画面の上に、ブランチを絞り込む欄を付けました</li>
-<li>中身の検索が速くなりました（専用の検索ヘルパーを使います）</li>
+<li>つないだドライブや iPhone を「このPC」に出し、右クリックや ⌘E で安全に取り外せるようにしました（dmg はディスクイメージごと外します）</li>
+<li>名前の検索とフォルダーの比較が速くなりました</li>
+<li>ファイルやフォルダーを左右に並べて比べる画面を付けました。Git の差分もこの画面で開けます</li>
+<li>一覧のリポジトリのフォルダーを右クリックしても Git のメニューが出るようにしました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.3/Tsuzura-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="AkqgN/0i1k2x92jrdXD20aaQwg9wKRVAJaHQsCgYFNXJddqdGkE6kqqzFqrOwncPvaPzHkfONPbjlJS2+OURDA==" length="8670369" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.4/Tsuzura-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="//VOhmtcVr/Bq0ijEISJU+RzZlf0TsP3hFReNqZ0cf0XwFAq/g9NOx/jJvnVBfQEBagCFDKp2jZooxxax258Ag==" length="8842454" />
     </item>
   </channel>
 </rss>
