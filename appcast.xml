@@ -3,19 +3,19 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.0.4</title>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>1.0.5</title>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 04 Dec 2026 09:43:40 +0000</pubDate>
-      <description><![CDATA[<h3>1.0.4</h3>
+      <pubDate>Sat, 05 Dec 2026 13:51:14 +0000</pubDate>
+      <description><![CDATA[<h3>1.0.5</h3>
 <ul>
-<li>つないだドライブや iPhone を「このPC」に出し、右クリックや ⌘E で安全に取り外せるようにしました（dmg はディスクイメージごと外します）</li>
-<li>名前の検索とフォルダーの比較が速くなりました</li>
-<li>ファイルやフォルダーを左右に並べて比べる画面を付けました。Git の差分もこの画面で開けます</li>
-<li>一覧のリポジトリのフォルダーを右クリックしても Git のメニューが出るようにしました</li>
+<li>GitHub の PR と Issue を見る画面を付けました。変わったファイルと差分を見られ、PR の作成・マージ・コメント、下書きとレビュー待ちの切り替えもできます。Git のパネルには PR の札を出し、Actions の結果の表示・再実行・取り消しもできます</li>
+<li>Git のフォルダーの .md をダブルクリックすると、右から出るビューアーで整形して見られるようにしました（← → で前後のファイル）</li>
+<li>Git のブランチのメニューを作り直し（ブランチの切り替えは ⌥⌘B）、コミットの画面でステージするファイルを選べるようにしました</li>
+<li>アプリ内のヘルプを最新にしました（比べる画面、ドライブと iPhone、⌥⌘B、Markdown のビューアー）</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.4/Tsuzura-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="//VOhmtcVr/Bq0ijEISJU+RzZlf0TsP3hFReNqZ0cf0XwFAq/g9NOx/jJvnVBfQEBagCFDKp2jZooxxax258Ag==" length="8842454" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.5/Tsuzura-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="RWiJULWzrPCMCwzwzWHoWuwywiXTQxHdPRDQRzj2sWgPNlEo1UjHIBIGnttyRHBVayRM9wRMEYnCCLDqjWoCAw==" length="11099966" />
     </item>
   </channel>
 </rss>
