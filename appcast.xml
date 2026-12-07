@@ -3,22 +3,18 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.0.6</title>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <title>1.0.7</title>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 07 Dec 2026 02:57:21 +0000</pubDate>
-      <description><![CDATA[<h3>1.0.6</h3>
+      <pubDate>Mon, 07 Dec 2026 05:39:20 +0000</pubDate>
+      <description><![CDATA[<h3>1.0.7</h3>
 <ul>
-<li>Git の競合を 3 列（自分｜結果｜相手）の画面で直せるようにしました。塊ごとに自分・相手・両方を選んで保存すると解決済みになります。競合の一覧から、マージを終える・リベースを続ける・飛ばす・中止するもできます</li>
-<li>Git のパネルに、リポジトリ全体の変更を破棄する「すべての変更を破棄…」を足しました</li>
-<li>選択中の項目の名前をもう一度クリックすると、名前を変えられるようにしました</li>
-<li>Markdown のビューアーで、HTML の details を開け閉めでき、ほかのタグも文字のまま出さないようにしました</li>
-<li>Git のログで、ブランチの札が縮んだり件名が消えたり、右の列がずれたりするのを直しました</li>
-<li>ブランチの切り替え（⌥⌘B）で、同じ名前のローカルがある行の印を正しく出すようにしました</li>
-<li>コミットの画面で新しいフォルダーの中のファイルを 1 つずつ選べないのと、GitHub の画面で一覧を隠しているのに案内が出るのを直しました</li>
+<li>新しいブランチを作る画面を足しました。名前を打つたびに使えるかを確かめ、起点（今のブランチ・ローカル・リモート・タグ・コミット）を選んで作れます。作ったあとに切り替えるかどうかも選べます</li>
+<li>ブランチの切り替え（⌥⌘B）で、まだ無い名前を打つと、その名前のブランチをすぐ作って切り替えられるようにしました。⌥↩ で新しいブランチの画面を開きます</li>
+<li>ブランチとタグの画面の行と、Git のログのコミットの右クリックから、そこを起点に新しいブランチを作れるようにしました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.6/Tsuzura-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="lrMp4KaVlGWFu7P5LwOU9Jyzu0R/qlVN3q+AP+bcPF3T/rp28DssolF5kcE/0oz1qPfPvf/L6wM0uN8EwjrpCw==" length="10858964" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.7/Tsuzura-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="ZdXNe/dB0vslhWl/iZDF8ahXWPUvYQRcya5mxZGxQYjG+oQk00C0EwbLHz3yfX9u7z5fEQVWRyHHbSQ0RQaFDA==" length="11293372" />
     </item>
   </channel>
 </rss>
