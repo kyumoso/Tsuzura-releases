@@ -3,19 +3,22 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.0.5</title>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>1.0.6</title>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Sat, 05 Dec 2026 13:51:14 +0000</pubDate>
-      <description><![CDATA[<h3>1.0.5</h3>
+      <pubDate>Mon, 07 Dec 2026 02:57:21 +0000</pubDate>
+      <description><![CDATA[<h3>1.0.6</h3>
 <ul>
-<li>GitHub の PR と Issue を見る画面を付けました。変わったファイルと差分を見られ、PR の作成・マージ・コメント、下書きとレビュー待ちの切り替えもできます。Git のパネルには PR の札を出し、Actions の結果の表示・再実行・取り消しもできます</li>
-<li>Git のフォルダーの .md をダブルクリックすると、右から出るビューアーで整形して見られるようにしました（← → で前後のファイル）</li>
-<li>Git のブランチのメニューを作り直し（ブランチの切り替えは ⌥⌘B）、コミットの画面でステージするファイルを選べるようにしました</li>
-<li>アプリ内のヘルプを最新にしました（比べる画面、ドライブと iPhone、⌥⌘B、Markdown のビューアー）</li>
+<li>Git の競合を 3 列（自分｜結果｜相手）の画面で直せるようにしました。塊ごとに自分・相手・両方を選んで保存すると解決済みになります。競合の一覧から、マージを終える・リベースを続ける・飛ばす・中止するもできます</li>
+<li>Git のパネルに、リポジトリ全体の変更を破棄する「すべての変更を破棄…」を足しました</li>
+<li>選択中の項目の名前をもう一度クリックすると、名前を変えられるようにしました</li>
+<li>Markdown のビューアーで、HTML の details を開け閉めでき、ほかのタグも文字のまま出さないようにしました</li>
+<li>Git のログで、ブランチの札が縮んだり件名が消えたり、右の列がずれたりするのを直しました</li>
+<li>ブランチの切り替え（⌥⌘B）で、同じ名前のローカルがある行の印を正しく出すようにしました</li>
+<li>コミットの画面で新しいフォルダーの中のファイルを 1 つずつ選べないのと、GitHub の画面で一覧を隠しているのに案内が出るのを直しました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.5/Tsuzura-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="RWiJULWzrPCMCwzwzWHoWuwywiXTQxHdPRDQRzj2sWgPNlEo1UjHIBIGnttyRHBVayRM9wRMEYnCCLDqjWoCAw==" length="11099966" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.6/Tsuzura-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="lrMp4KaVlGWFu7P5LwOU9Jyzu0R/qlVN3q+AP+bcPF3T/rp28DssolF5kcE/0oz1qPfPvf/L6wM0uN8EwjrpCw==" length="10858964" />
     </item>
   </channel>
 </rss>
