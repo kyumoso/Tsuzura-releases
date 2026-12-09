@@ -3,18 +3,57 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.0.7</title>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>1.1</title>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 07 Dec 2026 05:39:20 +0000</pubDate>
-      <description><![CDATA[<h3>1.0.7</h3>
+      <pubDate>Wed, 09 Dec 2026 14:28:19 +0000</pubDate>
+      <description><![CDATA[<h3>新しいこと</h3>
+<h4>ファイルの一覧</h4>
 <ul>
-<li>新しいブランチを作る画面を足しました。名前を打つたびに使えるかを確かめ、起点（今のブランチ・ローカル・リモート・タグ・コミット）を選んで作れます。作ったあとに切り替えるかどうかも選べます</li>
-<li>ブランチの切り替え（⌥⌘B）で、まだ無い名前を打つと、その名前のブランチをすぐ作って切り替えられるようにしました。⌥↩ で新しいブランチの画面を開きます</li>
-<li>ブランチとタグの画面の行と、Git のログのコミットの右クリックから、そこを起点に新しいブランチを作れるようにしました</li>
+<li>表示形式に「ツリー」（⌘0）を足しました。詳細表示と同じ列のまま、フォルダーの ▸ でその場に中身を開けます（⌥ を押しながらで下の階層もまとめて。→ ← でも開け閉め）</li>
+</ul>
+<h4>1Password と連携（設定 &gt; 1Password、はじめは切）</h4>
+<ul>
+<li>Git の SSH と、コミットの署名に 1Password の鍵を使えます</li>
+<li><code>.env</code> の秘密を 1Password に移し、<code>op://</code> の参照で扱えます</li>
+<li>GitHub のトークンを 1Password から読めます</li>
+</ul>
+<h4>GitHub の画面</h4>
+<ul>
+<li><strong>Issue</strong>：ラベル・担当・マイルストーンの付け替え、Issue を作る（ひな形つき）・閉じる・開き直す・題名と本文を直す。ラベルとマイルストーンの作成と管理。変えたあと 10 秒は「元に戻す」が出ます</li>
+<li><strong>PR</strong>：レビュー（コメント/承認/変更を頼む）、差分の行へのコメント、レビュー依頼、閉じる・開き直す、題名と本文を直す、つながった Issue の表示。PR を作る画面で pull_request_template を使えます</li>
+<li>Issue からブランチを作れます</li>
+<li>コメントを書くとき <code>@</code>（人）と <code>#</code>（Issue・PR）の候補とプレビュー。自分のコメントを直す・消す</li>
+<li>「自分宛て」の画面：いくつものリポジトリから、自分に関係する PR と Issue をまとめて見られます</li>
+<li>本文とコメントに貼られた画像をその場に表示（押すと大きく見られます）</li>
+<li>PR のチェックの行から、Actions の実行とジョブのログを開けます</li>
+</ul>
+<h4>Git</h4>
+<ul>
+<li>「変更を破棄…」「すべての変更を破棄…」を ⌘Z で元に戻せます</li>
+<li>一覧で競合したファイルを右クリック（またはダブルクリック）して、競合を直す画面を開けます</li>
+<li>クローンでは、使う GitHub のアカウントを画面に出します。アカウントが 1 つならそれを使い、2 つ以上なら毎回選んでからクローンします（黙って別のアカウントを使いません）</li>
+<li>ブランチとタグの画面を ⌥⌘B と同じ見た目にし、タグの一覧と「新しいタグ…」を足しました（ブランチの切り替えは ⌥⌘B で行います）</li>
+</ul>
+<h4>このフォルダーを整理</h4>
+<ul>
+<li>おまかせが賢くなりました（今あるフォルダーへ寄せる・撮った写真・名前の同じ言葉・インストーラーなど）。入った理由も出ます</li>
+<li>Apple Intelligence が使える Mac では「中身でも分ける」で、書類を中身の話題ごとに分けられます</li>
+</ul>
+<h4>ヘルプ</h4>
+<ul>
+<li>アプリ内ヘルプに「GitHub」のページを足し、PR・Issue・自分宛て・Actions などの使い方を見出しごとにまとめました</li>
+</ul>
+<h3>直したこと</h3>
+<ul>
+<li>比べる画面で、間の帯の曲線が見出しやツールバーにはみ出していたのを直しました</li>
+</ul>
+<h3>ご注意</h3>
+<ul>
+<li>GitHub への新しい書き込み（Issue・PR の操作）は、まだ本物の GitHub では十分に試していません。気になる動きがあれば知らせてください</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.0.7/Tsuzura-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="ZdXNe/dB0vslhWl/iZDF8ahXWPUvYQRcya5mxZGxQYjG+oQk00C0EwbLHz3yfX9u7z5fEQVWRyHHbSQ0RQaFDA==" length="11293372" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.1/Tsuzura-1.1.dmg" type="application/octet-stream" sparkle:edSignature="HRlA46TgQMfX+9q1GZiDfCAw1uD1lLQVPU10A0NeNdz96fe3MnjQlohcExQQbpWRhyo5Q2nTVAOC75ETd6NsBg==" length="12861018" />
     </item>
   </channel>
 </rss>
