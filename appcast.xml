@@ -3,16 +3,32 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.2.2</title>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <title>1.2.3</title>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 10 Dec 2026 05:31:40 +0000</pubDate>
-      <description><![CDATA[<h3>変えたこと</h3>
+      <pubDate>Thu, 10 Dec 2026 07:29:38 +0000</pubDate>
+      <description><![CDATA[<h3>新しいこと</h3>
+<h4>Git のフォルダーの差分</h4>
 <ul>
-<li>表示 メニューの「列の設定…」のパネルをなくしました。出す列と順番は、列の見出しを右クリックしたメニューと、見出しのドラッグで変えられます</li>
+<li>一覧の余白を右クリック →「Git」→「差分を表示（このフォルダー）」で、今開いているフォルダーの差分を開けます</li>
+<li>パスバーの Git のパネルに「差分…」を足しました。リポジトリ全体の差分を開きます</li>
+</ul>
+<h4>Markdown のビューアー</h4>
+<ul>
+<li>リンクを押すと開けるようになりました。<code>#見出し</code> はその見出しへ、ほかの .md は整形表示のまま、フォルダーは Tsuzura で、ほかのファイルは既定のアプリで、Web のリンクはブラウザで開きます</li>
+<li>先頭の front matter（YAML）を、項目と値の小さな表で見せます</li>
+<li>別のタブに替えたら、右の Markdown のビューアーを閉じるようにしました</li>
+</ul>
+<h4>速さ</h4>
+<ul>
+<li>詳細表示・ツリーのフォルダーのサイズを Rust のヘルパーでまとめて計算し、速くなりました（手元の計測で /Applications が 8.8 秒 → 3.0 秒）</li>
+</ul>
+<h3>直したこと</h3>
+<ul>
+<li>GitHub へのログインで、終わりを待つところが固まることがあったのを直しました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2.2/Tsuzura-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="W5XdFYZLrfWaK2/nWag/qaR8cJOuSWcYBm5DTm8Qg6RHhcB/kIFK8BQQUKVlBC0d/rMUIE/9QQ1dxwLPhOSSCw==" length="13069015" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2.3/Tsuzura-1.2.3.dmg" type="application/octet-stream" sparkle:edSignature="sZ76kfsK+juNsXE/lSbKdtbqZHzZusF7EBNtLTOp6BN8PGJDV7CuQ5PNQKjfmswx49ZkNYavA60nYqoyY9ubDg==" length="13115235" />
     </item>
   </channel>
 </rss>
