@@ -3,27 +3,16 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.2.1</title>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>1.2.2</title>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 10 Dec 2026 05:15:59 +0000</pubDate>
-      <description><![CDATA[<h3>よくなったこと</h3>
-<h4>ファイルの一覧</h4>
+      <pubDate>Thu, 10 Dec 2026 05:31:40 +0000</pubDate>
+      <description><![CDATA[<h3>変えたこと</h3>
 <ul>
-<li>列の見出しをドラッグすると、ほかの列が横にずれて入る場所が空くようになりました</li>
-<li>表示 メニューの項目にアイコンを付けました</li>
-</ul>
-<h4>速さ</h4>
-<ul>
-<li>フォルダーの比較の「中身も比べる」を Rust のヘルパーで並べて読むようにし、速くなりました（手元の計測で約 2.5 倍）</li>
-<li>名前の検索で、Spotlight と Rust のヘルパーのたどりを同時に始めて結果を合わせます。Spotlight に載っていない隠しファイルなども見つかりやすくなりました</li>
-</ul>
-<h3>直したこと</h3>
-<ul>
-<li>列の見出しを右クリックしても、列のメニューが出なかったのを直しました</li>
+<li>表示 メニューの「列の設定…」のパネルをなくしました。出す列と順番は、列の見出しを右クリックしたメニューと、見出しのドラッグで変えられます</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2.1/Tsuzura-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="Fbig5DTJC7l7s88JSKBUz7JFQyo4RU3ehD7CQrPswhed0HNIfb8kMWw3dEbYdXLLINvIfWa/1wMW9ESoFyYxBQ==" length="13087128" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2.2/Tsuzura-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="W5XdFYZLrfWaK2/nWag/qaR8cJOuSWcYBm5DTm8Qg6RHhcB/kIFK8BQQUKVlBC0d/rMUIE/9QQ1dxwLPhOSSCw==" length="13069015" />
     </item>
   </channel>
 </rss>
