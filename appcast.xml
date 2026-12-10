@@ -3,37 +3,27 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.2</title>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <title>1.2.1</title>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 10 Dec 2026 04:35:26 +0000</pubDate>
-      <description><![CDATA[<h3>新しいこと</h3>
-<h4>Git のフォルダーの差分</h4>
-<ul>
-<li>フォルダーを右クリック →「Git」→「差分を表示」で、WinMerge のような画面が開きます。上に変わったファイルの一覧（色分けした木の形）、下に選んだファイルの差分が出ます</li>
-<li>一覧では「違うものだけ」と「すべて」を切り替えられます。ステージ済みの変更がある行には点が付きます</li>
-<li>行を選んで「ステージ」「ステージ解除」「変更を破棄…」ができます（破棄は一覧のウィンドウで ⌘Z で戻せます）</li>
-<li>下の差分では、間の帯の ▶ を押すとその塊を最後のコミットの内容に戻せます。「保存」か ⌘S でファイルに書きます（それまでは ⌘Z で取り消せます）</li>
-<li>「前の違い」「次の違い」（⌥↑ ⌥↓、F7 F8）で違いを順に選べ、ファイルの最後まで行くと次の変わったファイルへ進みます</li>
-<li>ダブルクリックか Return で、比べる画面を大きく開けます</li>
-</ul>
-<h4>比べる画面</h4>
-<ul>
-<li>間の帯に塊ごとの ▶（右へ写す）と ◀（左へ写す）を出しました</li>
-<li>差分の計算を Rust のヘルパーで行うようにし、大きなファイルでも速くなりました（手元の計測で 1.7〜4.2 倍）</li>
-</ul>
+      <pubDate>Thu, 10 Dec 2026 05:15:59 +0000</pubDate>
+      <description><![CDATA[<h3>よくなったこと</h3>
 <h4>ファイルの一覧</h4>
 <ul>
-<li>詳細表示とツリー表示で、列の見出しをドラッグして順番を変えられます（名前はいつも左端）</li>
-<li>見出しを右クリックするか、表示 メニューの「列の設定…」で、出す列を選べます。新しく「最後に開いた日」「バージョン」「タグ」の列を足しました。「既定に戻す」で元に戻せます</li>
+<li>列の見出しをドラッグすると、ほかの列が横にずれて入る場所が空くようになりました</li>
+<li>表示 メニューの項目にアイコンを付けました</li>
+</ul>
+<h4>速さ</h4>
+<ul>
+<li>フォルダーの比較の「中身も比べる」を Rust のヘルパーで並べて読むようにし、速くなりました（手元の計測で約 2.5 倍）</li>
+<li>名前の検索で、Spotlight と Rust のヘルパーのたどりを同時に始めて結果を合わせます。Spotlight に載っていない隠しファイルなども見つかりやすくなりました</li>
 </ul>
 <h3>直したこと</h3>
 <ul>
-<li>フォルダーの差分の画面で、ファイルを選ぶと一覧が一番上に戻っていたのを直しました</li>
-<li>アップデートの知らせで、変更点の小見出しやコードがそのまま記号で出ていたのを直しました</li>
+<li>列の見出しを右クリックしても、列のメニューが出なかったのを直しました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2/Tsuzura-1.2.dmg" type="application/octet-stream" sparkle:edSignature="Bx99QFyY3+FMvUM0Xdo9wmukdJ61NGye9Ng6K6I444wcPk/K78UKaAwCcLMEhB9q055lugSXkx+nb8T5kdncCA==" length="13052481" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2.1/Tsuzura-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="Fbig5DTJC7l7s88JSKBUz7JFQyo4RU3ehD7CQrPswhed0HNIfb8kMWw3dEbYdXLLINvIfWa/1wMW9ESoFyYxBQ==" length="13087128" />
     </item>
   </channel>
 </rss>
