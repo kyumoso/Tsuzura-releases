@@ -3,18 +3,30 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.2.4</title>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <title>1.3</title>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 10 Dec 2026 08:28:55 +0000</pubDate>
-      <description><![CDATA[<h3>よくなったこと</h3>
+      <pubDate>Thu, 10 Dec 2026 16:32:21 +0000</pubDate>
+      <description><![CDATA[<h3>新しいこと</h3>
+<h4>ファイルの操作</h4>
 <ul>
-<li>サイドバーにピン留めしたフォルダーと、その下に開いたフォルダーのアイコンにも、一覧と同じフォルダーの色が出るようになりました（右クリックの「色」を変えるとすぐ変わります）</li>
-<li>一覧のリポジトリのフォルダーを右クリック →「Git」→「差分を表示」で、そのリポジトリ全体の差分を開けるようになりました</li>
-<li>右クリックの「Git」の「PR を見る…」のアイコンを、プルリクエストの形に変えました</li>
+<li>元に戻した操作を「やり直す」（⇧⌘Z）でもう一度行えます。一覧の余白の右クリックにも出ます</li>
+<li>「操作の履歴」（⌥⌘Z）：ウィンドウで行った操作を古い順に並べ、行の「ここまで戻す」「ここまでやり直す」でまとめて戻したりやり直したりできます</li>
+</ul>
+<h4>Git</h4>
+<ul>
+<li><strong>変更の退避（stash）</strong>：右クリックの「Git」→「変更を退避（stash）…」で、作業中の変更を退避できます（未追跡のファイルも含められます）</li>
+<li><strong>チェリーピック</strong>：ログのコミットを右クリック →「このコミットを今のブランチに取り込む（チェリーピック）…」</li>
+<li><strong>リバート</strong>：ログのコミットを右クリック →「このコミットを打ち消す（リバート）…」</li>
+<li><strong>直前のコミットを直す</strong>：コミットの画面の「直前のコミットを直す」のチェック（プッシュ前のコミットだけ）</li>
+<li>差分の画面で、違いの塊ごと・選んだ行ごとにステージ・ステージ解除できます。上の帯の「比べる相手」で、HEAD ⇄ 作業中・ステージ ⇄ 作業中・HEAD ⇄ ステージを切り替えられます</li>
+</ul>
+<h4>圧縮ファイル</h4>
+<ul>
+<li>tar（.tar.gz・.tgz・.tar.bz2・.tar.xz など）・7z・RAR の中を、ZIP と同じくフォルダーのように見られます（読むだけ。開く・Quick Look・コピー・すべて展開ができます）</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.2.4/Tsuzura-1.2.4.dmg" type="application/octet-stream" sparkle:edSignature="wf+kQ0GUTa+F4sum4q9EyHR5/wsleu9D0//PjMlvqiuk5lWUmqusK/13WRdweSJkCgt+pa1AyWY6Y2+COKVODA==" length="13111656" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.3/Tsuzura-1.3.dmg" type="application/octet-stream" sparkle:edSignature="6veb9Hk9jmCrmp8ViCas8y1fhksqh0Vcn0IzEjz3MUIslXKzLNMzFgy2lKOtVMVrAhGhxfeWGizisrPungitDQ==" length="13229023" />
     </item>
   </channel>
 </rss>
