@@ -3,34 +3,37 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.4</title>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>1.5</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 14 Dec 2026 06:37:22 +0000</pubDate>
-      <description><![CDATA[<h3>Tsuzura 1.4</h3>
+      <pubDate>Wed, 16 Dec 2026 04:43:07 +0000</pubDate>
+      <description><![CDATA[<h3>Tsuzura 1.5</h3>
 <h3>新しいこと</h3>
+<h4>シェルフ</h4>
+<ul>
+<li><strong>ほかのアプリからも使えます</strong>：Chrome などほかのアプリが前面のままでも、⌥Space でシェルフを開けます（アクセシビリティの許可は要らなくなり、最初からオンです）</li>
+<li>画像・リンク・文字もシェルフに置けます。シェルフ、固定したフォルダーのカード、コマンドバーのボタン、画面の上の端にドロップすると、画像・.webloc・.txt として置かれます</li>
+<li>メニューバーのメニューに「シェルフを開く」を足しました</li>
+</ul>
 <h4>Git</h4>
 <ul>
-<li><strong>コミットの画面で差分を見られます</strong>：左に「未ステージ」「ステージ済み」の 2 つの欄、右に押したファイルの差分が出ます。行の「＋」「−」（ダブルクリックでも同じ）でステージ・ステージ解除でき、差分の画面では塊ごと・行ごとにもステージできます</li>
-<li>欄は見出しで畳めます。ツリーのフォルダーは行を押して畳め、⌥ を押しながらでまとめて畳む・開くができます</li>
+<li><strong>Git の状態の出し方を選べます</strong>：設定の「Git」の「状態の出し方」で、アイコンのしるし（今までどおり）・Git の列・名前の横の文字から選べます</li>
+<li>Git の列は詳細・ツリーの表示で名前のすぐ右に出て、「変更あり」などの言葉で状態が分かります。見出しを押すと状態ごとに並べ替えられます</li>
 </ul>
-<h4>コマンドバー</h4>
+<h4>見た目</h4>
 <ul>
-<li><strong>ボタンを並べ替え・隠し・足せます</strong>：コマンドバーを右クリックすると、ボタンを出す・隠す・既定に戻すメニューが出ます。⌘ を押しながらボタンをドラッグすると並べ替えられます</li>
-<li>足せるボタン：プレビュー・隠しファイル・中身を検索・左右のフォルダーを比べる・元に戻す・やり直す・Git のログ</li>
-</ul>
-<h3>速くなったこと</h3>
-<ul>
-<li><strong>容量の内訳</strong>（⌥⌘I）が 3〜5 倍ほど速くなりました（ホームフォルダー全体で 61 秒 → 13 秒ほど）</li>
-<li><strong>スマートクリーン</strong>：上の帯グラフ（4 倍ほど）と、キャッシュやプロジェクトのフォルダーの大きさの計算（2 倍ほど）が速くなりました。大きさが同じで中身の違う大きなファイルが多いときは、重複ファイル探しも速くなります</li>
+<li><strong>取り消しにくい操作のボタンを赤にしました</strong>：完全に削除・変更の破棄・ブランチの削除などは、実行するボタンが赤く、右クリックの項目が赤い字になります</li>
+<li>PR の画面のマージのボタンを緑にしました。マージできないときは、ボタンの左に理由が出ます。増えた行・減った行の数は緑と赤で出ます</li>
+<li>担当・ラベル・マイルストーンなどを選ぶプルダウンが、欄の真下にくっついて開くようになりました</li>
+<li>CLAUDE.md・GEMINI.md など、名前に大文字を含むファイルにもそれぞれのアイコンが出ます。.github/FUNDING.yml のように、入っているフォルダーで決まるアイコンも出ます</li>
 </ul>
 <h3>直したこと</h3>
 <ul>
-<li>フォルダーのサイズの列で、ほかのアプリのデータの場所（~/Library/Group Containers など）のフォルダーが小さく出ることがあったのを直しました</li>
-<li>フォルダーのサイズの列で、名前が「._」で始まるファイルまで数えていたのを直しました</li>
+<li><strong>スマートクリーンでごみ箱に移せなかったのを直しました</strong>：1 件見つからない・移せないだけで残りも止まっていたのを、その候補を飛ばして残りを移すようにしました。移したものは ⌘Z でまとめて戻せます</li>
+<li>移せなかったものは、名前と場所、理由とどうすればよいか（削除を拒否するアクセス権・ロックなど）を知らせます</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.4/Tsuzura-1.4.dmg" type="application/octet-stream" sparkle:edSignature="YGA1yIFCTae8SjVcN72JI6lEdk4lKPGM5Co0K70oCqa8IH1T0Sv7js+96NJSWMbF24asbg68DZV4zJKYdjvCBw==" length="13330961" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.5/Tsuzura-1.5.dmg" type="application/octet-stream" sparkle:edSignature="hyui0PYxcadN2euInaGcAJ7pNg6TbQOpJuh1UsiqiplZzNQRnYfoPeU33AJ4v1Owzna5DpNgrw2rv/44n0OdDw==" length="13410068" />
     </item>
   </channel>
 </rss>
