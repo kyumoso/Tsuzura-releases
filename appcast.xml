@@ -3,37 +3,48 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>1.5</title>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <title>2.0</title>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Wed, 16 Dec 2026 04:43:07 +0000</pubDate>
-      <description><![CDATA[<h3>Tsuzura 1.5</h3>
+      <pubDate>Thu, 17 Dec 2026 05:56:38 +0000</pubDate>
+      <description><![CDATA[<h3>Tsuzura 2.0</h3>
 <h3>新しいこと</h3>
-<h4>シェルフ</h4>
+<h4>画像ビューアー</h4>
 <ul>
-<li><strong>ほかのアプリからも使えます</strong>：Chrome などほかのアプリが前面のままでも、⌥Space でシェルフを開けます（アクセシビリティの許可は要らなくなり、最初からオンです）</li>
-<li>画像・リンク・文字もシェルフに置けます。シェルフ、固定したフォルダーのカード、コマンドバーのボタン、画面の上の端にドロップすると、画像・.webloc・.txt として置かれます</li>
-<li>メニューバーのメニューに「シェルフを開く」を足しました</li>
+<li><strong>画像をダブルクリック（Enter）すると、一覧の場所いっぱいに画像が出ます</strong>：← → で一覧の前後の画像へ移れます（画像でないファイルは飛ばします）</li>
+<li>＋ −・ピンチ・画像のダブルクリックで拡大・縮小、0 で全体、1 で 100% です。拡大したらドラッグで動かせます</li>
+<li>R・L で 90° 回して見られます（ファイルは書き換えません）。GIF は動きます</li>
+<li>⌘⌫ で見ている画像をごみ箱へ移せます（⌘Z で戻せます）。Esc で閉じます</li>
+<li>設定 &gt; 一般「画像を開いたら」で、今までどおり既定のアプリで開くようにもできます</li>
+</ul>
+<h4>コピーと移動</h4>
+<ul>
+<li><strong>コピー・移動を待ち行列で順に行います</strong>：動いている間に足したコピー・移動は、終わってから順に行います</li>
+<li>ステータスバーの ⏸ / ▶ で一時停止・再開でき、残り時間も出ます。「あと N 件」を押すと、待っている操作を見たり取り消したりできます</li>
+</ul>
+<h4>フォルダーの同期</h4>
+<ul>
+<li><strong>フォルダーの比較の画面で「右を左と同じにする…」「左を右と同じにする…」を選べます</strong>（片方向のミラー）</li>
+<li>実行の前にプレビューが出て、行ごとに外せます。消すものと置き換えた古い版はごみ箱へ移り、⌘Z の 1 回で全体を戻せます</li>
+<li>フォルダーの比較で「隠しファイルも比べる」を選べます</li>
 </ul>
 <h4>Git</h4>
 <ul>
-<li><strong>Git の状態の出し方を選べます</strong>：設定の「Git」の「状態の出し方」で、アイコンのしるし（今までどおり）・Git の列・名前の横の文字から選べます</li>
-<li>Git の列は詳細・ツリーの表示で名前のすぐ右に出て、「変更あり」などの言葉で状態が分かります。見出しを押すと状態ごとに並べ替えられます</li>
+<li><strong>worktree（作業ツリー）の一覧のウィンドウ</strong>：右クリックの「Git」→「worktree の一覧…」などから、worktree を一覧・作る・開く・消すことができます</li>
+<li>GitHub の PR の画面の「worktree に取り出す…」で、今のフォルダーの変更をそのままにして PR を別のフォルダーに取り出せます</li>
 </ul>
-<h4>見た目</h4>
+<h4>そのほか</h4>
 <ul>
-<li><strong>取り消しにくい操作のボタンを赤にしました</strong>：完全に削除・変更の破棄・ブランチの削除などは、実行するボタンが赤く、右クリックの項目が赤い字になります</li>
-<li>PR の画面のマージのボタンを緑にしました。マージできないときは、ボタンの左に理由が出ます。増えた行・減った行の数は緑と赤で出ます</li>
-<li>担当・ラベル・マイルストーンなどを選ぶプルダウンが、欄の真下にくっついて開くようになりました</li>
-<li>CLAUDE.md・GEMINI.md など、名前に大文字を含むファイルにもそれぞれのアイコンが出ます。.github/FUNDING.yml のように、入っているフォルダーで決まるアイコンも出ます</li>
+<li><strong>中身の検索</strong>（⌥⌘F）で「正規表現」「.gitignore に従う」を選べます</li>
+<li><strong>「このPC」のドライブに使用量の帯と空きが出ます</strong>：90% 以上使っているドライブは赤くなります</li>
+<li><strong>プロパティ（⌥Return）に「セキュリティ」のタブ</strong>：ごみ箱へ移せるか（移せないときは理由とどうすればよいか）、持ち主、アクセス権、ACL、ロックを見られます（見るだけで変えません）</li>
 </ul>
-<h3>直したこと</h3>
+<h3>速くなったこと</h3>
 <ul>
-<li><strong>スマートクリーンでごみ箱に移せなかったのを直しました</strong>：1 件見つからない・移せないだけで残りも止まっていたのを、その候補を飛ばして残りを移すようにしました。移したものは ⌘Z でまとめて戻せます</li>
-<li>移せなかったものは、名前と場所、理由とどうすればよいか（削除を拒否するアクセス権・ロックなど）を知らせます</li>
+<li><strong>項目の多いフォルダーを速く開きます</strong>：読めた分から先に出すので、30 万個の項目のフォルダーでも最初の行が 0.2 秒ほどで出ます（今までは 2 秒ほど）。読み込みの間に画面が固まることも減りました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v1.5/Tsuzura-1.5.dmg" type="application/octet-stream" sparkle:edSignature="hyui0PYxcadN2euInaGcAJ7pNg6TbQOpJuh1UsiqiplZzNQRnYfoPeU33AJ4v1Owzna5DpNgrw2rv/44n0OdDw==" length="13410068" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.0/Tsuzura-2.0.dmg" type="application/octet-stream" sparkle:edSignature="Uc8x3yHVxDBQnzSgRn9B1ybAPAhQpVdQVOjHtHWnczxc13xgjC4JCAIm9TSc5a+6xqpqazUFdFmZpJZaEJsEAg==" length="13799079" />
     </item>
   </channel>
 </rss>
