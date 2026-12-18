@@ -3,27 +3,18 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>2.1</title>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <title>2.1.1</title>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 18 Dec 2026 04:45:52 +0000</pubDate>
-      <description><![CDATA[<h3>Tsuzura 2.1</h3>
-<h3>新しいこと</h3>
-<h4>中身を見る</h4>
+      <pubDate>Fri, 18 Dec 2026 07:14:55 +0000</pubDate>
+      <description><![CDATA[<h3>Tsuzura 2.1.1</h3>
+<h3>直したこと</h3>
 <ul>
-<li><strong>シェルやコマンドのファイルの中身を、実行せずに Tsuzura の中で読めます</strong>：コマンドバーの「中身を見る」ボタン・右クリックの「中身を見る」・F3 で、選んでいるファイルの中身が右から出ます（もう一度 F3 か Esc で閉じます）</li>
-<li>等幅の字・行番号つきで、読むだけです。選んでコピーしたり、⌘F で探したりできます</li>
-<li>上に、何のスクリプトか（<code>#!</code> の行や拡張子から）、実行できる印が付いているか、文字コード・改行・行数・大きさが出ます</li>
-<li>← → で、一覧の今の並びの前後のファイルに替わります。一覧で ↑↓ で選び直しても、ビューアーがそのファイルに替わります</li>
-<li>テキストでないファイルは中身を出さず、種類（例：「Mach-O 64-bit executable arm64」）を出します。20 MB を超えるファイルは読みません</li>
-<li>ダブルクリックの動きは今までどおりです（<code>.command</code> は実行、ほかは既定のアプリで開きます）</li>
-</ul>
-<h3>速くなったこと</h3>
-<ul>
-<li><strong>タブの切り替えが速くなりました</strong>：最近使った 8 つのタブの一覧を作ったまま残すので、切り替えにかかる時間がおよそ半分（0.1 秒ほど → 0.05 秒ほど）になりました</li>
+<li><strong>アドレスバーの余白をクリックしたとき（⌘L も）、文字が右の検索欄に入っていたのを直しました</strong>：入力欄に替わったら、そのまま場所を打てます</li>
+<li><strong>アドレスバーに入力している途中で別のタブに替えて戻ると、アドレスバーが空の入力欄のまま残っていたのを直しました</strong>：タブを替えたときは入力を取り消して（Esc と同じ）、元の表示に戻ります</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.1/Tsuzura-2.1.dmg" type="application/octet-stream" sparkle:edSignature="uXf6mKOfUXcJkOzkjXz2VaPEWnW+Ll6iMakp4ODzXN8XjDoULoPeDGKfAf/ObfwQUQBZHXfo11gwRDo386YuAg==" length="13756572" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.1.1/Tsuzura-2.1.1.dmg" type="application/octet-stream" sparkle:edSignature="Ys2Y8pR5f+hNnQKpEooTrQ4UR9987UD6ov0zfNEUtt4vzGCCkci0wJPogPPHF2Er6k02I0e98VsBDPmv2HMZCA==" length="13844582" />
     </item>
   </channel>
 </rss>
