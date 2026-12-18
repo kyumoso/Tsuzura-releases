@@ -1,7 +1,5 @@
 # Tsuzura（葛籠）
 
-<img src="images/icon.png" alt="Tsuzura のアイコン" width="96" align="right">
-
 Tsuzura は、Windows 11 のエクスプローラーのように使える Mac 用のファイル マネージャーです。
 タブ、分割表示、Windows と同じキー操作、元に戻す、ごみ箱の「元の場所」などがあります。
 加えて、Git、ターミナル、ファイルの変換、オンデバイス AI も入っています。画面の文字は日本語です。
