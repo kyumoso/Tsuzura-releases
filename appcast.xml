@@ -3,22 +3,16 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>2.5</title>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>2.5</sparkle:shortVersionString>
+      <title>2.5.1</title>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 18 Dec 2026 10:47:48 +0000</pubDate>
-      <description><![CDATA[<h3>新しいこと</h3>
+      <pubDate>Fri, 18 Dec 2026 17:23:55 +0000</pubDate>
+      <description><![CDATA[<h3>変えたこと</h3>
 <ul>
-<li><strong>API の仕様書（OpenAPI・Swagger）を整形して見られるようになりました</strong>：Git のリポジトリの中で仕様書（YAML・JSON）をダブルクリックするか、右クリックの「API の仕様書として見る」で、一覧の場所いっぱいに読みやすく出します。← → で前後の仕様書に移れます。「YAML を見る」で中身、「編集」で既定のアプリが開きます</li>
-<li><strong>一覧で、API の仕様書には OpenAPI・Swagger のロゴが付くようになりました</strong></li>
-</ul>
-<h3>変えたこと</h3>
-<ul>
-<li><strong>アプリのアイコンを新しい葛籠の絵に替えました</strong>：macOS 26 では、灰色の枠に小さく入らず、緑の板いっぱいに出ます</li>
-</ul>
-<p>仕様書のビューアーはネットにつながりません。表示には同梱の Redoc（MIT ライセンス）を使います。</p>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.5/Tsuzura-2.5.dmg" type="application/octet-stream" sparkle:edSignature="hBtCDjxt0i/ja3vpdYu96jOn7KqQQAiIINTeSFZfWmewDSwrMdQOmoKdR002LDvB7xXD7FXujPQnQ2bUAIlbDw==" length="18157757" />
+<li><strong>アプリのアイコンを描き直しました</strong>：白い板に葛籠を描いた、すっきりした絵になりました</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.5.1/Tsuzura-2.5.1.dmg" type="application/octet-stream" sparkle:edSignature="bzfHjUtewLHpaSJlqoLfEViLCkQxl++T05BLKSUSeaBJYCMKyakxGnuix9pHOOtVyIjd6aS4uvhCzHRCTehYDA==" length="15297076" />
     </item>
   </channel>
 </rss>
