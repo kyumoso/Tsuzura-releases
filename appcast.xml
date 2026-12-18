@@ -3,48 +3,27 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>2.0</title>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <title>2.1</title>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 17 Dec 2026 05:56:38 +0000</pubDate>
-      <description><![CDATA[<h3>Tsuzura 2.0</h3>
+      <pubDate>Fri, 18 Dec 2026 04:45:52 +0000</pubDate>
+      <description><![CDATA[<h3>Tsuzura 2.1</h3>
 <h3>新しいこと</h3>
-<h4>画像ビューアー</h4>
+<h4>中身を見る</h4>
 <ul>
-<li><strong>画像をダブルクリック（Enter）すると、一覧の場所いっぱいに画像が出ます</strong>：← → で一覧の前後の画像へ移れます（画像でないファイルは飛ばします）</li>
-<li>＋ −・ピンチ・画像のダブルクリックで拡大・縮小、0 で全体、1 で 100% です。拡大したらドラッグで動かせます</li>
-<li>R・L で 90° 回して見られます（ファイルは書き換えません）。GIF は動きます</li>
-<li>⌘⌫ で見ている画像をごみ箱へ移せます（⌘Z で戻せます）。Esc で閉じます</li>
-<li>設定 &gt; 一般「画像を開いたら」で、今までどおり既定のアプリで開くようにもできます</li>
-</ul>
-<h4>コピーと移動</h4>
-<ul>
-<li><strong>コピー・移動を待ち行列で順に行います</strong>：動いている間に足したコピー・移動は、終わってから順に行います</li>
-<li>ステータスバーの ⏸ / ▶ で一時停止・再開でき、残り時間も出ます。「あと N 件」を押すと、待っている操作を見たり取り消したりできます</li>
-</ul>
-<h4>フォルダーの同期</h4>
-<ul>
-<li><strong>フォルダーの比較の画面で「右を左と同じにする…」「左を右と同じにする…」を選べます</strong>（片方向のミラー）</li>
-<li>実行の前にプレビューが出て、行ごとに外せます。消すものと置き換えた古い版はごみ箱へ移り、⌘Z の 1 回で全体を戻せます</li>
-<li>フォルダーの比較で「隠しファイルも比べる」を選べます</li>
-</ul>
-<h4>Git</h4>
-<ul>
-<li><strong>worktree（作業ツリー）の一覧のウィンドウ</strong>：右クリックの「Git」→「worktree の一覧…」などから、worktree を一覧・作る・開く・消すことができます</li>
-<li>GitHub の PR の画面の「worktree に取り出す…」で、今のフォルダーの変更をそのままにして PR を別のフォルダーに取り出せます</li>
-</ul>
-<h4>そのほか</h4>
-<ul>
-<li><strong>中身の検索</strong>（⌥⌘F）で「正規表現」「.gitignore に従う」を選べます</li>
-<li><strong>「このPC」のドライブに使用量の帯と空きが出ます</strong>：90% 以上使っているドライブは赤くなります</li>
-<li><strong>プロパティ（⌥Return）に「セキュリティ」のタブ</strong>：ごみ箱へ移せるか（移せないときは理由とどうすればよいか）、持ち主、アクセス権、ACL、ロックを見られます（見るだけで変えません）</li>
+<li><strong>シェルやコマンドのファイルの中身を、実行せずに Tsuzura の中で読めます</strong>：コマンドバーの「中身を見る」ボタン・右クリックの「中身を見る」・F3 で、選んでいるファイルの中身が右から出ます（もう一度 F3 か Esc で閉じます）</li>
+<li>等幅の字・行番号つきで、読むだけです。選んでコピーしたり、⌘F で探したりできます</li>
+<li>上に、何のスクリプトか（<code>#!</code> の行や拡張子から）、実行できる印が付いているか、文字コード・改行・行数・大きさが出ます</li>
+<li>← → で、一覧の今の並びの前後のファイルに替わります。一覧で ↑↓ で選び直しても、ビューアーがそのファイルに替わります</li>
+<li>テキストでないファイルは中身を出さず、種類（例：「Mach-O 64-bit executable arm64」）を出します。20 MB を超えるファイルは読みません</li>
+<li>ダブルクリックの動きは今までどおりです（<code>.command</code> は実行、ほかは既定のアプリで開きます）</li>
 </ul>
 <h3>速くなったこと</h3>
 <ul>
-<li><strong>項目の多いフォルダーを速く開きます</strong>：読めた分から先に出すので、30 万個の項目のフォルダーでも最初の行が 0.2 秒ほどで出ます（今までは 2 秒ほど）。読み込みの間に画面が固まることも減りました</li>
+<li><strong>タブの切り替えが速くなりました</strong>：最近使った 8 つのタブの一覧を作ったまま残すので、切り替えにかかる時間がおよそ半分（0.1 秒ほど → 0.05 秒ほど）になりました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.0/Tsuzura-2.0.dmg" type="application/octet-stream" sparkle:edSignature="Uc8x3yHVxDBQnzSgRn9B1ybAPAhQpVdQVOjHtHWnczxc13xgjC4JCAIm9TSc5a+6xqpqazUFdFmZpJZaEJsEAg==" length="13799079" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.1/Tsuzura-2.1.dmg" type="application/octet-stream" sparkle:edSignature="uXf6mKOfUXcJkOzkjXz2VaPEWnW+Ll6iMakp4ODzXN8XjDoULoPeDGKfAf/ObfwQUQBZHXfo11gwRDo386YuAg==" length="13756572" />
     </item>
   </channel>
 </rss>
