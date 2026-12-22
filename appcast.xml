@@ -3,16 +3,31 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>2.5.1</title>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+      <title>2.6</title>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>2.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 18 Dec 2026 17:23:55 +0000</pubDate>
-      <description><![CDATA[<h3>変えたこと</h3>
+      <pubDate>Tue, 22 Dec 2026 06:22:05 +0000</pubDate>
+      <description><![CDATA[<p>アプリ全体を 2 回見直して、70 件の不具合を直しました。</p>
+<h3>変えたこと</h3>
 <ul>
-<li><strong>アプリのアイコンを描き直しました</strong>：白い板に葛籠を描いた、すっきりした絵になりました</li>
+<li><strong>比べる画面の右端の地図で、色のどこを押してもその違いへ移るようになりました</strong></li>
+<li><strong>ほかのアプリからのドロップは、いつもコピーになりました</strong>：元のファイルは残ります。⌘ を押しながらで移動です</li>
+<li><strong>⌘Q で終えるときも、保存していない変更を確かめるようになりました</strong>：比べる画面・競合の解決・Markdown の編集が対象です</li>
+<li><strong>ヘルプの「ごみ箱」に、クラウドや外付けのディスクのごみ箱の説明を足しました</strong></li>
+</ul>
+<h3>直したこと</h3>
+<ul>
+<li><strong>ファイル</strong>：シェルフから移したファイルがごみ箱に入ることがある、名前の変更で隣のファイルを上書きすることがある（大文字小文字を区別するディスク）、ごみ箱から別の場所へ戻すことがある、などを直しました</li>
+<li><strong>Git</strong>：名前を変えたファイルの「変更を破棄」でファイルが消える、名前に [ ] を含むファイルで別のファイルにも効く、などを直しました。クローン中に「保存先に既にあります」と出ることもなくなりました</li>
+<li><strong>1Password</strong>：「移す」で、複数行の値（秘密鍵など）の 2 行目から後ろがファイルに残るのを直しました</li>
+<li><strong>ZIP</strong>：変更すると実行の権限とリンクが失われる、パスワード付きの ZIP から名前に [ ] を含むファイルを取り出せない、を直しました</li>
+<li><strong>検索</strong>：サイズに大きすぎる値を入れると落ちる、一部の結果が抜ける、探し直すと止められなくなる、を直しました</li>
+<li><strong>スマートクリーン</strong>：重複の「残す 1 つ」は、ほかの候補に入っていても移しません。iCloud の項目は候補にしません</li>
+<li><strong>Markdown</strong>：保存するとき、ほかのアプリで変わっていたら確かめます。リンクからスクリプトや実行ファイルは開きません</li>
+<li><strong>GitHub</strong>：Issue の一覧が空になる、100 件より先のコメントが出ない、を直しました。本文を保存する前に、ほかの人が直していないか確かめます</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.5.1/Tsuzura-2.5.1.dmg" type="application/octet-stream" sparkle:edSignature="bzfHjUtewLHpaSJlqoLfEViLCkQxl++T05BLKSUSeaBJYCMKyakxGnuix9pHOOtVyIjd6aS4uvhCzHRCTehYDA==" length="15297076" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.6/Tsuzura-2.6.dmg" type="application/octet-stream" sparkle:edSignature="7Kg8PhUkHEDjLbHeZP0XdsYyOhw9srvwrqNv9vn4juHLE8aFlrMGN9dOtjqQTYVYabwsoDJLKUHfjuV8g2jKAw==" length="15130364" />
     </item>
   </channel>
 </rss>
