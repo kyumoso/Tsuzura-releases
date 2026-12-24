@@ -3,31 +3,31 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>2.6</title>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>2.6</sparkle:shortVersionString>
+      <title>2.6.1</title>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>2.6.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 22 Dec 2026 06:22:05 +0000</pubDate>
-      <description><![CDATA[<p>アプリ全体を 2 回見直して、70 件の不具合を直しました。</p>
+      <pubDate>Thu, 24 Dec 2026 07:11:55 +0000</pubDate>
+      <description><![CDATA[<p>設定の画面を見やすくし、検索でアプリが落ちるものを含む不具合を直しました。</p>
 <h3>変えたこと</h3>
 <ul>
-<li><strong>比べる画面の右端の地図で、色のどこを押してもその違いへ移るようになりました</strong></li>
-<li><strong>ほかのアプリからのドロップは、いつもコピーになりました</strong>：元のファイルは残ります。⌘ を押しながらで移動です</li>
-<li><strong>⌘Q で終えるときも、保存していない変更を確かめるようになりました</strong>：比べる画面・競合の解決・Markdown の編集が対象です</li>
-<li><strong>ヘルプの「ごみ箱」に、クラウドや外付けのディスクのごみ箱の説明を足しました</strong></li>
+<li><strong>設定の画面を、左に項目を並べる形にしました</strong>：長い説明は ⓘ を押すと出ます。設定の値はそのまま引き継ぎます</li>
+<li><strong>開くアプリが決まっていないファイルを開くと、開くアプリを選ぶ画面が出るようになりました</strong>：これまではエラーが出て終わっていました</li>
 </ul>
 <h3>直したこと</h3>
 <ul>
-<li><strong>ファイル</strong>：シェルフから移したファイルがごみ箱に入ることがある、名前の変更で隣のファイルを上書きすることがある（大文字小文字を区別するディスク）、ごみ箱から別の場所へ戻すことがある、などを直しました</li>
-<li><strong>Git</strong>：名前を変えたファイルの「変更を破棄」でファイルが消える、名前に [ ] を含むファイルで別のファイルにも効く、などを直しました。クローン中に「保存先に既にあります」と出ることもなくなりました</li>
-<li><strong>1Password</strong>：「移す」で、複数行の値（秘密鍵など）の 2 行目から後ろがファイルに残るのを直しました</li>
-<li><strong>ZIP</strong>：変更すると実行の権限とリンクが失われる、パスワード付きの ZIP から名前に [ ] を含むファイルを取り出せない、を直しました</li>
-<li><strong>検索</strong>：サイズに大きすぎる値を入れると落ちる、一部の結果が抜ける、探し直すと止められなくなる、を直しました</li>
-<li><strong>スマートクリーン</strong>：重複の「残す 1 つ」は、ほかの候補に入っていても移しません。iCloud の項目は候補にしません</li>
-<li><strong>Markdown</strong>：保存するとき、ほかのアプリで変わっていたら確かめます。リンクからスクリプトや実行ファイルは開きません</li>
-<li><strong>GitHub</strong>：Issue の一覧が空になる、100 件より先のコメントが出ない、を直しました。本文を保存する前に、ほかの人が直していないか確かめます</li>
+<li><strong>検索</strong>：条件が 1 つだけの検索でアプリが落ちるのを直しました</li>
+<li><strong>新しいフォルダー</strong>：作ったあと、名前の入力欄が途中で閉じることがあるのを直しました</li>
+<li><strong>プロパティ</strong>：「開くアプリ」の「変更…」で一覧が空になることがあるのを直しました</li>
+<li><strong>容量の内訳</strong>：シンボリックリンクのフォルダーで 0 件になるのを直しました</li>
+<li><strong>コピー</strong>：ロックされた項目、読み取り専用のフォルダー、フォルダーへのリンクの中へコピーできないのを直しました</li>
+<li><strong>圧縮</strong>：読めないファイルが多いと終わらない、失敗すると壊れた ZIP が残る、リンクだけを圧縮するとリンク先が入る、「v1.2」のようなフォルダーが「v1.zip」になる、名前に記号のある項目を取り出せない、を直しました</li>
+<li><strong>比べる</strong>：中身の違うパッケージ（.app など）が「同じ」と出るのを直しました</li>
+<li><strong>Git と GitHub</strong>：改行が CRLF のファイルで行ごとの履歴や PR の差分が崩れる、シンボリックリンクの印と操作がリンク先のファイルのものになる、を直しました</li>
+<li><strong>Markdown</strong>：シンボリックリンクのファイルを編集すると保存できない、見出し・一覧・表・コメントの表示が崩れる、を直しました</li>
+<li><strong>パスの入力</strong>：「..」を含むパスや、ターミナルからコピーした「\(」などを含むパスを正しく開けるようにしました</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.6/Tsuzura-2.6.dmg" type="application/octet-stream" sparkle:edSignature="7Kg8PhUkHEDjLbHeZP0XdsYyOhw9srvwrqNv9vn4juHLE8aFlrMGN9dOtjqQTYVYabwsoDJLKUHfjuV8g2jKAw==" length="15130364" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.6.1/Tsuzura-2.6.1.dmg" type="application/octet-stream" sparkle:edSignature="/gOWShw/9UHMGvl4UiYtknQqUTu9rQ7utQdISz40ostCap00ZLeaX4zCGXdyTCGDBBSgBgAdp6KevLNarAPpBA==" length="15132624" />
     </item>
   </channel>
 </rss>
