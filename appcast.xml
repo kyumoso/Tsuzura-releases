@@ -3,26 +3,17 @@
   <channel>
     <title>Tsuzura</title>
     <item>
-      <title>2.6.3</title>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>2.6.3</sparkle:shortVersionString>
+      <title>2.6.4</title>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>2.6.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 25 Dec 2026 04:58:01 +0000</pubDate>
-      <description><![CDATA[<p>カラム表示の動きを Finder に揃え、カラムが勝手に閉じる不具合を直しました。</p>
-<h3>変えたこと</h3>
-<ul>
-<li><strong>カラム表示の貼り付けと新規作成の先が変わりました</strong>：フォルダーを 1 つ選んでいるときは、Finder と同じように、そのフォルダーの中に入ります。何も選んでいないときや、ファイルを選んでいるときは、今までどおり今のカラムのフォルダーに入ります</li>
-</ul>
+      <pubDate>Fri, 25 Dec 2026 08:47:08 +0000</pubDate>
+      <description><![CDATA[<p>カラム表示で、フォルダーを選ぶたびにカラムの並び順が変わる不具合を直しました。2.6.3 をお使いの方は、早めの更新をおすすめします。</p>
 <h3>直したこと</h3>
 <ul>
-<li><strong>カラムが閉じる</strong>：余白をクリックしても、右のカラムが閉じないようにしました。別の項目を選ぶか、別の場所へ移動するまで開いたままです</li>
-<li><strong>空のフォルダー</strong>：空のフォルダーにも、→ とダブルクリックで入れるようにしました。読めないフォルダーは、理由を出して見分けられるようにしました</li>
-<li><strong>左右のカラムの表示</strong>：フォルダーの中身が変わったときや、並べ替え・隠しファイルの設定を変えたときに、すべてのカラムに反映するようにしました</li>
-<li><strong>左右のカラムの操作</strong>：右クリックのメニュー、項目のドラッグ、カラムへのドロップができるようにしました</li>
-<li><strong>カラムの幅</strong>：境目のドラッグで幅を変えられ、ダブルクリックで名前がすべて見える幅になります</li>
-<li><strong>ドロップの枠の色</strong>：ファイルを落とした後に、落とし先の枠の色が残るのを直しました</li>
+<li><strong>カラム表示の並び順</strong>：ダウンロードの中のフォルダーや、その中の項目を選ぶと、左右のカラムの並び順が変わり、カーソルの下が別の項目になっていました。カラムごとに並び順を保ち、どの項目を選んでも行が動かないようにしました。並べ替えを自分で選んだときは、今までどおりすべてのカラムに効きます</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.6.3/Tsuzura-2.6.3.dmg" type="application/octet-stream" sparkle:edSignature="vg+Xoc7iwI6oGT6Bii/P7mPrqQnWIJ/APouz2gPYzs+itBwsYMQg/JCPQ+4HUF2IpivA/qI1Iv2zK2pJrxHTCg==" length="15417215" />
+      <enclosure url="https://github.com/kyumoso/Tsuzura-releases/releases/download/v2.6.4/Tsuzura-2.6.4.dmg" type="application/octet-stream" sparkle:edSignature="cDa1b9uDtlpJTo/oyhBUGXH47ngbfqzD0Rs4S/pb9b3jec7Rflba83Pdsw5lSgPLvT8Bd2SpnqR5S/Tv/ZtwBA==" length="15415588" />
     </item>
   </channel>
 </rss>
